@@ -22,6 +22,7 @@ from a JSON file.
 - Newtonsoft.Json
 
 ## Screenshots
-<img width="1289" height="637" alt="WhatsApp Image 2026-12-23 at 01 47 24" src="https://github.com/user-attachments/assets/6c7570d1-5c5b-4b49-8a47-bf86c8ab5016" />
-<img width="1600" height="676" alt="WhatsApp Image 2026-12-23 at 01 53 45" src="https://github.com/user-attachments/assets/db740d21-3e1e-45d2-b4f8-5f45cfe7cea9" />
+<img width="1845" height="988" alt="aytn2" src="https://github.com/user-attachments/assets/e1323a05-4e15-4de1-8eb1-d1a486d4be70" />
+<img width="1912" height="989" alt="aytn" src="https://github.com/user-attachments/assets/c12fb350-0d35-4cbc-afad-e9ee32d90a1d" />
+
 
